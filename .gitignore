@@ -1,0 +1,9 @@
+/build/
+/*.elf
+/*.bin
+/*.hix
+*.o
+*.d
+*.map
+*.swp
+*.swo
